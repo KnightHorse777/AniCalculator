@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AniCalculator</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="shortcut icon" type="image/x-icon" href="../images/logo.png" />
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <div class="app-container">
+    <div class="header">
+      <h1><i class="fas fa-calculator"></i> AniCalculator</h1>
+      <p class="tagline">One tool for all your calculation needs</p>
+    </div>
+
+    <div class="container">
+      <div class="card">
+        <label for="functionSelect"><i class="fas fa-functions function-icon"></i> Choose a Function:</label>
+        <select id="functionSelect" onchange="showForm()">
+          <option value="">-- Select a function --</option>
+          <option value="basic">🧮 Basic Calculator</option>
+          <option value="binary">🔢 Binary Calculator</option>
+          <option value="factorial">✴️ Factorial</option>
+          <option value="cube">🧊 Cube</option>
+          <option value="electricity">⚡ Electric Bill</option>
+          <option value="prime">🔍 Prime Check</option>
+          <option value="traffic">🚕 Traffic Meter</option>
+          <option value="love">❤️ Love Calculator</option>
+          <option value="greater">📊 Greater & Smallest (3 Numbers)</option>
+          <option value="perfect">🌟 Perfect Number Checker</option>
+        </select>
+      </div>
+
+      <div class="card" id="formSection"></div>
+
+      <div id="output" class="card" style="display: none;"></div>
+    </div>
+
+    <div class="footer">
+      <p>© 2025 AniCalculator | Designed with ❤️</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
